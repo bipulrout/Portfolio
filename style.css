@@ -1,0 +1,240 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+/* ------- Header Section ---------- */
+
+.header {
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    justify-content: space-between;
+    background-color: #253956;
+    padding: 5px 80px;
+}
+
+.header>h2 {
+    font-size: 35px;
+}
+
+.menu a {
+    margin-left: 50px;
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+}
+
+.menu a:link {
+    color: white;
+}
+
+.menu a:visited {
+    color: white;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+.menu a:active {
+    color: orange;
+}
+
+/* Hero Section */
+
+.hero {
+    background-color: #253956;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 80px;
+}
+
+
+
+.hero_content h1 {
+    margin-bottom: 20px;
+    font-size: 40px;
+    color: #ffffff;
+
+}
+
+.highlighter_one {
+    color: #FF0000;
+}
+
+#highlighter_two {
+    color: #00FF57;
+}
+
+.hero_content p {
+    margin-bottom: 10px;
+    font-size: 18px;
+    color: #ffffff;
+    margin-bottom: 60px;
+}
+
+.hero_content a {
+    border: 2px solid #ffffff;
+    font-size: 18px;
+    font-weight: 550;
+    padding: 14px 20px;
+    border-radius: 5px;
+    color: #fff;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.hero_content > a:hover {
+    background-color: #21667d;
+}
+
+.photo img {
+    height: 320px;
+    width: 320px;
+    border: 2px solid #FFA800;
+    border-radius: 50%;
+}
+
+/* ------------About me section ----------  */
+
+.about_me {
+    display: flex;
+    justify-items: center;
+    padding: 30px 80px;
+    gap: 60px;
+}
+
+
+.left_side img {
+    width: 300px;
+    height: 300px;
+    border: 5px solid #253956;
+}
+
+.right_side {
+    color: black;
+    font-weight: 545;
+    line-height: 23px;
+    margin-right: 15px;
+}
+
+.right_side h1 {
+    margin: 10px 0 15px 0;
+}
+
+.right_side p {
+    text-align: justify;
+    margin-bottom: 15px;
+    font-weight: 550;
+    font-size: 14px;
+}
+
+.right_side>button {
+    color: #ffffff;
+    padding: 13px 45px;
+    font-size: 15px;
+    font-weight: 550;
+    background-color: #253956;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+
+/* ---------- Skils Section ----------- */
+
+.skills {
+    background-color: #253956;
+    padding: 20px 80px;
+}
+
+.skills>h2 {
+    font-size: 35px;
+    color: #75F94C;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+#high {
+    color: #FFA800;
+}
+
+
+.Skills_cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+.skills_card h3 {
+    color: #ffffff;
+    margin-top: 10px;
+}
+
+.Skills_cards img {
+    width: 300px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+/* ------------- Services Section ---------- */
+
+.services {
+    width: 100%;
+    height: 200px;
+    background: url('/public/bggg.jpg') no-repeat center/cover rgba(0, 0, 0, 0.5);
+
+
+}
+
+.intouch {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 30px 0;
+}
+
+.intouch p {
+    margin-bottom: 10px;
+}
+
+.intouch>p>span {
+
+    color: #FFA800;
+    font-weight: 600;
+}
+
+.social_media img {
+    margin-left: 10px;
+    width: 30px;
+    margin-bottom: 10px;
+}
+
+.copyrights {
+    background-color: #253956;
+    padding: 12px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.copyrights>p {
+    font-size: 14px;
+}
